@@ -1,0 +1,94 @@
+{
+  "schema": "pharaoh-ghost-theme-store",
+  "version": 1,
+  "updatedAt": "2026-12-25",
+  "license": "LICENSE",
+  "licenseName": "Pharaoh Ghost Theme License 1.0",
+  "themes": [
+    {
+      "id": "royal-shabahoo",
+      "name": {
+        "ar": "شبحو الملكي",
+        "en": "Royal Shabahoo"
+      },
+      "description": {
+        "ar": "شبحو الملكي بأقصى واقعية: كتان منسوج بخيوط وألياف ظاهرة وحواف مهترئة خفيفة، دهب مصقول بخدوش دقيقة وصل منحوت بقشور محفورة، وجسم شبح من زجاج مصنفر شبه شفاف متوهج من جوه بإضاءة سينمائية وعيون لامعة بانعكاسات نافذة، على رملي دافئ وشريط سفلي بترولي غامق وصف موسع ظاهر.",
+        "en": "Royal Shabahoo at maximum realism: woven linen with visible threads, fibre fuzz and lightly frayed edges, brushed lightly-scratched gold and engraved-scale uraeus, frosted-glass translucent ghost body glowing from within with cinematic light and glossy eyes with window reflections, warm sand, deep petrol bottom bar, expanded row on."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 2,
+      "file": "themes/royal-shabahoo.pgtheme.json",
+      "sizeBytes": 4002,
+      "sha256": "8dd21a3614d2a13cc3fa6ccc7b9b97f9f7ce4c9bc70d2eeb916398c65c2a014b",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "pharaoh-classic",
+      "name": {
+        "ar": "الفرعوني الكلاسيكي",
+        "en": "Pharaoh Classic"
+      },
+      "description": {
+        "ar": "الهوية الأصلية: رملي دافئ وبترولي ودهبي هادئ.",
+        "en": "The original identity: warm sand, petrol teal, quiet gold."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 2,
+      "file": "themes/pharaoh-classic.pgtheme.json",
+      "sizeBytes": 3349,
+      "sha256": "55e0d5326072a6bb3bb0812d94a62a66485f8c7a0d0840b02558e86c3cd488bd",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "midnight-nile",
+      "name": {
+        "ar": "نيل منتصف الليل",
+        "en": "Midnight Nile"
+      },
+      "description": {
+        "ar": "داكن هادئ: كحلي النيل ليلًا مع دهبي خافت.",
+        "en": "Calm dark: night Nile navy with muted gold."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 2,
+      "file": "themes/midnight-nile.pgtheme.json",
+      "sizeBytes": 3316,
+      "sha256": "b4721ec299532535053a47d7ba908beae4f96573d5a9b7d52ecaab8e3febac0d",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "sand-minimal",
+      "name": {
+        "ar": "رملي بسيط",
+        "en": "Sand Minimal"
+      },
+      "description": {
+        "ar": "أبسط نسخة: أبيض ورملي، من غير شبحو في الرئيسية، وشريط علوي.",
+        "en": "The simplest cut: white and sand, no home mascot, top bar."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 2,
+      "file": "themes/sand-minimal.pgtheme.json",
+      "sizeBytes": 3134,
+      "sha256": "c5499e74c1376f8695dfb4a61852b55f2663f5ce542d15eeda070abdae362d12",
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "id": "playful-shabahoo",
+      "name": {
+        "ar": "شبحو المرح",
+        "en": "Playful Shabahoo"
+      },
+      "description": {
+        "ar": "ألوان أجرأ وحواف أدور وشبحو حاضر أكتر، مع صف موسع ظاهر.",
+        "en": "Bolder colours, rounder corners, more Shabahoo, expanded row on."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 2,
+      "file": "themes/playful-shabahoo.pgtheme.json",
+      "sizeBytes": 3344,
+      "sha256": "44cc5494ba15fd9d6f3be744115682ce68a3e92933b18e4142ba244cb4e101fd",
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}
