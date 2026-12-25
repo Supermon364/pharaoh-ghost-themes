@@ -1,94 +1,618 @@
 {
   "schema": "pharaoh-ghost-theme-store",
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-25",
   "license": "LICENSE",
   "licenseName": "Pharaoh Ghost Theme License 1.0",
-  "themes": [
+  "note": "Background-only themes, full-screen gallery store. Free use inside Pharaoh Ghost only (Pharaoh Ghost Theme License 1.0).",
+  "imageThemes": [
     {
-      "id": "royal-shabahoo",
+      "id": "moon-ronin",
       "name": {
-        "ar": "شبحو الملكي",
-        "en": "Royal Shabahoo"
+        "ar": "رونين القمر",
+        "en": "Moon Ronin"
       },
       "description": {
-        "ar": "شبحو الملكي بأقصى واقعية: كتان منسوج بخيوط وألياف ظاهرة وحواف مهترئة خفيفة، دهب مصقول بخدوش دقيقة وصل منحوت بقشور محفورة، وجسم شبح من زجاج مصنفر شبه شفاف متوهج من جوه بإضاءة سينمائية وعيون لامعة بانعكاسات نافذة، على رملي دافئ وشريط سفلي بترولي غامق وصف موسع ظاهر.",
-        "en": "Royal Shabahoo at maximum realism: woven linen with visible threads, fibre fuzz and lightly frayed edges, brushed lightly-scratched gold and engraved-scale uraeus, frosted-glass translucent ghost body glowing from within with cinematic light and glossy eyes with window reflections, warm sand, deep petrol bottom bar, expanded row on."
+        "ar": "محارب وحيد تحت قمر كامل فوق بحيرة جبلية، كحلي وفضي هادئ.",
+        "en": "A lone warrior under a full moon over a mountain lake, calm indigo and silver."
       },
       "author": "Pharaoh Ghost",
-      "version": 2,
-      "file": "themes/royal-shabahoo.pgtheme.json",
-      "sizeBytes": 4002,
-      "sha256": "8dd21a3614d2a13cc3fa6ccc7b9b97f9f7ce4c9bc70d2eeb916398c65c2a014b",
-      "minAppVersion": "0.1.0"
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1157566,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/moon-ronin-portrait.webp",
+          "sizeBytes": 533026,
+          "sha256": "804f79c84fccdd990e7b9519b65de8d74b9a0785c529a79d44304f2fbd3d15dd"
+        },
+        "landscape.webp": {
+          "path": "themes/moon-ronin-landscape.webp",
+          "sizeBytes": 624540,
+          "sha256": "f9b8736e801527d0abf2fb9aa3b2b5522f025aed7f0f3328a9eb87f5e11edb86"
+        },
+        "preview.jpg": {
+          "path": "themes/moon-ronin-preview.jpg",
+          "sizeBytes": 32581,
+          "sha256": "818b7679995eb8a1fd8cbf87f042474399f6932711a6d5e17f43c4cead84d01b"
+        }
+      },
+      "preview": {
+        "path": "themes/moon-ronin-preview.jpg",
+        "sizeBytes": 32581,
+        "sha256": "818b7679995eb8a1fd8cbf87f042474399f6932711a6d5e17f43c4cead84d01b"
+      }
     },
     {
-      "id": "pharaoh-classic",
+      "id": "blood-eclipse-shogun",
       "name": {
-        "ar": "الفرعوني الكلاسيكي",
-        "en": "Pharaoh Classic"
+        "ar": "شوغون كسوف الدم",
+        "en": "Blood Eclipse Shogun"
       },
       "description": {
-        "ar": "الهوية الأصلية: رملي دافئ وبترولي ودهبي هادئ.",
-        "en": "The original identity: warm sand, petrol teal, quiet gold."
+        "ar": "كسوف أحمر فوق ساحة معركة، أسود وأحمر ناري.",
+        "en": "A red eclipse over a battlefield, black and fiery red."
       },
       "author": "Pharaoh Ghost",
-      "version": 2,
-      "file": "themes/pharaoh-classic.pgtheme.json",
-      "sizeBytes": 3349,
-      "sha256": "55e0d5326072a6bb3bb0812d94a62a66485f8c7a0d0840b02558e86c3cd488bd",
-      "minAppVersion": "0.1.0"
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1061374,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/blood-eclipse-shogun-portrait.webp",
+          "sizeBytes": 503858,
+          "sha256": "28d8b97d2377d757e486404048a27a84373c0cdc4f4e48fbd9476b0423c7a843"
+        },
+        "landscape.webp": {
+          "path": "themes/blood-eclipse-shogun-landscape.webp",
+          "sizeBytes": 557516,
+          "sha256": "2c92c355a30b251fc8ee7186ad23a34cd671b7ea1b0734b476e0de47673b1d32"
+        },
+        "preview.jpg": {
+          "path": "themes/blood-eclipse-shogun-preview.jpg",
+          "sizeBytes": 31804,
+          "sha256": "9e0e4adaa839092ef132af8c4c4d43f6c7f855a9a06273a7d6d32df44dc3ad88"
+        }
+      },
+      "preview": {
+        "path": "themes/blood-eclipse-shogun-preview.jpg",
+        "sizeBytes": 31804,
+        "sha256": "9e0e4adaa839092ef132af8c4c4d43f6c7f855a9a06273a7d6d32df44dc3ad88"
+      }
     },
     {
-      "id": "midnight-nile",
+      "id": "cyber-yokai-tokyo",
       "name": {
-        "ar": "نيل منتصف الليل",
-        "en": "Midnight Nile"
+        "ar": "يوكاي طوكيو السايبر",
+        "en": "Cyber Yokai Tokyo"
       },
       "description": {
-        "ar": "داكن هادئ: كحلي النيل ليلًا مع دهبي خافت.",
-        "en": "Calm dark: night Nile navy with muted gold."
+        "ar": "شبح صغير في زقاق نيون بنفسجي في طوكيو المستقبل.",
+        "en": "A little ghost in a purple neon alley of future Tokyo."
       },
       "author": "Pharaoh Ghost",
-      "version": 2,
-      "file": "themes/midnight-nile.pgtheme.json",
-      "sizeBytes": 3316,
-      "sha256": "b4721ec299532535053a47d7ba908beae4f96573d5a9b7d52ecaab8e3febac0d",
-      "minAppVersion": "0.1.0"
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1678266,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/cyber-yokai-tokyo-portrait.webp",
+          "sizeBytes": 649358,
+          "sha256": "fb540432cf196b210c2de2dd8e91ced807f6be09c8ce80836c0b1810d4b82d3d"
+        },
+        "landscape.webp": {
+          "path": "themes/cyber-yokai-tokyo-landscape.webp",
+          "sizeBytes": 1028908,
+          "sha256": "91ae6ec1691eaf1259241542b88c099421c7d83529ed6bf825fa7d8358787f79"
+        },
+        "preview.jpg": {
+          "path": "themes/cyber-yokai-tokyo-preview.jpg",
+          "sizeBytes": 40872,
+          "sha256": "a5018ca17a7b7dec959f4d3b8b026439af9050e98c60879ddf555f5d63f78f3d"
+        }
+      },
+      "preview": {
+        "path": "themes/cyber-yokai-tokyo-preview.jpg",
+        "sizeBytes": 40872,
+        "sha256": "a5018ca17a7b7dec959f4d3b8b026439af9050e98c60879ddf555f5d63f78f3d"
+      }
     },
     {
-      "id": "sand-minimal",
+      "id": "sakura-phantom",
       "name": {
-        "ar": "رملي بسيط",
-        "en": "Sand Minimal"
+        "ar": "شبح الساكورا",
+        "en": "Sakura Phantom"
       },
       "description": {
-        "ar": "أبسط نسخة: أبيض ورملي، من غير شبحو في الرئيسية، وشريط علوي.",
-        "en": "The simplest cut: white and sand, no home mascot, top bar."
+        "ar": "شبح وردي تحت أزهار الكرز والقمر فوق نهر هادئ.",
+        "en": "A pink phantom under cherry blossoms and moonlight over a quiet river."
       },
       "author": "Pharaoh Ghost",
-      "version": 2,
-      "file": "themes/sand-minimal.pgtheme.json",
-      "sizeBytes": 3134,
-      "sha256": "c5499e74c1376f8695dfb4a61852b55f2663f5ce542d15eeda070abdae362d12",
-      "minAppVersion": "0.1.0"
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1772534,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/sakura-phantom-portrait.webp",
+          "sizeBytes": 645990,
+          "sha256": "16257961dd617a5bb14af970873d0b07f84594b796416e694e9fb7316794ac65"
+        },
+        "landscape.webp": {
+          "path": "themes/sakura-phantom-landscape.webp",
+          "sizeBytes": 1126544,
+          "sha256": "a3726818066186e7794fbbf692ba06c881bc0275c4d61becae763ff75ae941e3"
+        },
+        "preview.jpg": {
+          "path": "themes/sakura-phantom-preview.jpg",
+          "sizeBytes": 43641,
+          "sha256": "bdf0a4cb4f0c21309374773a4e1c80a0a4a74b9b71dccd0fff5faf34f52c7464"
+        }
+      },
+      "preview": {
+        "path": "themes/sakura-phantom-preview.jpg",
+        "sizeBytes": 43641,
+        "sha256": "bdf0a4cb4f0c21309374773a4e1c80a0a4a74b9b71dccd0fff5faf34f52c7464"
+      }
     },
     {
-      "id": "playful-shabahoo",
+      "id": "kitsune-shrine",
       "name": {
-        "ar": "شبحو المرح",
-        "en": "Playful Shabahoo"
+        "ar": "معبد الكيتسوني",
+        "en": "Kitsune Shrine"
       },
       "description": {
-        "ar": "ألوان أجرأ وحواف أدور وشبحو حاضر أكتر، مع صف موسع ظاهر.",
-        "en": "Bolder colours, rounder corners, more Shabahoo, expanded row on."
+        "ar": "كاهنة وثعلبان أبيضان عند معبد على ضفة بحيرة قمرية.",
+        "en": "A shrine maiden and two white foxes by a moonlit lake."
       },
       "author": "Pharaoh Ghost",
-      "version": 2,
-      "file": "themes/playful-shabahoo.pgtheme.json",
-      "sizeBytes": 3344,
-      "sha256": "44cc5494ba15fd9d6f3be744115682ce68a3e92933b18e4142ba244cb4e101fd",
-      "minAppVersion": "0.1.0"
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1175140,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/kitsune-shrine-portrait.webp",
+          "sizeBytes": 591980,
+          "sha256": "838b1f91825290ab6a9ae1d5747306cbc3beb89112ca46ea477e8e22369d160c"
+        },
+        "landscape.webp": {
+          "path": "themes/kitsune-shrine-landscape.webp",
+          "sizeBytes": 583160,
+          "sha256": "8303448e7101bb0cdc5f238ad173a19c8f5fe27663a84f03a57ddd1e404d2e2b"
+        },
+        "preview.jpg": {
+          "path": "themes/kitsune-shrine-preview.jpg",
+          "sizeBytes": 40904,
+          "sha256": "c07e13037cb734f62ef9a88d6e8ba4b39eed0563b57e0590a408ed4c8e6bfeb4"
+        }
+      },
+      "preview": {
+        "path": "themes/kitsune-shrine-preview.jpg",
+        "sizeBytes": 40904,
+        "sha256": "c07e13037cb734f62ef9a88d6e8ba4b39eed0563b57e0590a408ed4c8e6bfeb4"
+      }
+    },
+    {
+      "id": "dragon-emperor",
+      "name": {
+        "ar": "إمبراطور التنين",
+        "en": "Dragon Emperor"
+      },
+      "description": {
+        "ar": "إمبراطور وتنين سماوي فوق قصر سحابي بنفسجي.",
+        "en": "An emperor and a celestial dragon above a violet cloud palace."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1243336,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/dragon-emperor-portrait.webp",
+          "sizeBytes": 608780,
+          "sha256": "a3df4ca9f3da7a46946cb9f381439871ad7fe21f5a283f103effb1189db9375a"
+        },
+        "landscape.webp": {
+          "path": "themes/dragon-emperor-landscape.webp",
+          "sizeBytes": 634556,
+          "sha256": "f804232fc4eaa168f2f90928f5d2754db179573a6bf92aea1673e013c1aa0864"
+        },
+        "preview.jpg": {
+          "path": "themes/dragon-emperor-preview.jpg",
+          "sizeBytes": 38590,
+          "sha256": "6dd59067c772a2df79f3fda74f0dafa70f5f5213b765c8ddeebebb435eb51039"
+        }
+      },
+      "preview": {
+        "path": "themes/dragon-emperor-preview.jpg",
+        "sizeBytes": 38590,
+        "sha256": "6dd59067c772a2df79f3fda74f0dafa70f5f5213b765c8ddeebebb435eb51039"
+      }
+    },
+    {
+      "id": "yuki-onna-ice-queen",
+      "name": {
+        "ar": "ملكة الثلج",
+        "en": "Yuki-onna Ice Queen"
+      },
+      "description": {
+        "ar": "ملكة ثلج تحت شفق قطبي فوق بحيرة متجمدة.",
+        "en": "An ice queen under the aurora over a frozen lake."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1332976,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/yuki-onna-ice-queen-portrait.webp",
+          "sizeBytes": 671768,
+          "sha256": "3f4435a8f1c32800b01eb2c1c34a1becb34bc3d08ddbbe1fbf8d5c9d7f26f783"
+        },
+        "landscape.webp": {
+          "path": "themes/yuki-onna-ice-queen-landscape.webp",
+          "sizeBytes": 661208,
+          "sha256": "4ba7ae6f77fc342fcc92febc5c6a861d4da4e27cacc49e2e689d107b19f5fb51"
+        },
+        "preview.jpg": {
+          "path": "themes/yuki-onna-ice-queen-preview.jpg",
+          "sizeBytes": 45481,
+          "sha256": "6445a6020af888338ad2e55d3a059b0a210350a6586a06f85234d1211229bc6c"
+        }
+      },
+      "preview": {
+        "path": "themes/yuki-onna-ice-queen-preview.jpg",
+        "sizeBytes": 45481,
+        "sha256": "6445a6020af888338ad2e55d3a059b0a210350a6586a06f85234d1211229bc6c"
+      }
+    },
+    {
+      "id": "gothic-vampire-castle",
+      "name": {
+        "ar": "قلعة مصاصي الدماء",
+        "en": "Gothic Vampire Castle"
+      },
+      "description": {
+        "ar": "قلعة قوطية على جبل تحت قمر كامل وضباب.",
+        "en": "A gothic castle on a mountain under a full moon and fog."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 910868,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/gothic-vampire-castle-portrait.webp",
+          "sizeBytes": 456222,
+          "sha256": "795100437652ad222e645f4032bba782ab6d14da8e0a4c0b4af2a7ad1feadbcd"
+        },
+        "landscape.webp": {
+          "path": "themes/gothic-vampire-castle-landscape.webp",
+          "sizeBytes": 454646,
+          "sha256": "2f14bf37122bb2ff8fab43a36992627db02cb21a582e635c81d8e3696283a7bf"
+        },
+        "preview.jpg": {
+          "path": "themes/gothic-vampire-castle-preview.jpg",
+          "sizeBytes": 29131,
+          "sha256": "b9e2981c59522d63787759bd735f00def8ffb7947039dd46a75da27e66557bc2"
+        }
+      },
+      "preview": {
+        "path": "themes/gothic-vampire-castle-preview.jpg",
+        "sizeBytes": 29131,
+        "sha256": "b9e2981c59522d63787759bd735f00def8ffb7947039dd46a75da27e66557bc2"
+      }
+    },
+    {
+      "id": "viking-raven",
+      "name": {
+        "ar": "غراب الفايكنج",
+        "en": "Viking Raven"
+      },
+      "description": {
+        "ar": "محارب فايكنج وغرابه تحت الشفق القطبي فوق مضيق.",
+        "en": "A Viking warrior and his raven under the aurora over a fjord."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1119342,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/viking-raven-portrait.webp",
+          "sizeBytes": 535224,
+          "sha256": "c0b02b2c189de1dbdc7f12ff26b7ece47f6a2d05a82ab3f2242fa198440218a5"
+        },
+        "landscape.webp": {
+          "path": "themes/viking-raven-landscape.webp",
+          "sizeBytes": 584118,
+          "sha256": "341f991e81fffefcc23a6a3537c35f4e2fd2709860670f11aa0cfad16ae1c657"
+        },
+        "preview.jpg": {
+          "path": "themes/viking-raven-preview.jpg",
+          "sizeBytes": 33513,
+          "sha256": "8d418e76290e147077fffeeeb09dc8feb6aded3e36028574953441d2c0613cdb"
+        }
+      },
+      "preview": {
+        "path": "themes/viking-raven-preview.jpg",
+        "sizeBytes": 33513,
+        "sha256": "8d418e76290e147077fffeeeb09dc8feb6aded3e36028574953441d2c0613cdb"
+      }
+    },
+    {
+      "id": "anubis-moon-temple",
+      "name": {
+        "ar": "معبد أنوبيس القمري",
+        "en": "Anubis Moon Temple"
+      },
+      "description": {
+        "ar": "أنوبيس والأهرامات تحت قمر كامل على ضفة النيل، بنفسجي ودهبي.",
+        "en": "Anubis and the pyramids under a full moon on the Nile, violet and gold."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1060460,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/anubis-moon-temple-portrait.webp",
+          "sizeBytes": 531984,
+          "sha256": "be511689ca95512b1c0b432b223806076f7f57ac6908b6489f99e41d2a2c98d0"
+        },
+        "landscape.webp": {
+          "path": "themes/anubis-moon-temple-landscape.webp",
+          "sizeBytes": 528476,
+          "sha256": "683416fe74ffcad3e081d8dce602e7f0d0f987efe5bff5d4e352c0bd27e4abab"
+        },
+        "preview.jpg": {
+          "path": "themes/anubis-moon-temple-preview.jpg",
+          "sizeBytes": 34506,
+          "sha256": "c2b6bf39f44cef565624d6814e5e1c63e0e454f761031994b8f19aea8bd48709"
+        }
+      },
+      "preview": {
+        "path": "themes/anubis-moon-temple-preview.jpg",
+        "sizeBytes": 34506,
+        "sha256": "c2b6bf39f44cef565624d6814e5e1c63e0e454f761031994b8f19aea8bd48709"
+      }
+    },
+    {
+      "id": "pirate-phantom",
+      "name": {
+        "ar": "شبح القراصنة",
+        "en": "Pirate Phantom"
+      },
+      "description": {
+        "ar": "شبح قرصان صغير وسفينة أشباح تحت القمر.",
+        "en": "A little pirate ghost and a ghost ship under the moon."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1050012,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/pirate-phantom-portrait.webp",
+          "sizeBytes": 449996,
+          "sha256": "5d6758fab18aa2dba472e78338fa16a2ab2b8e3826ec805a16be051d03642036"
+        },
+        "landscape.webp": {
+          "path": "themes/pirate-phantom-landscape.webp",
+          "sizeBytes": 600016,
+          "sha256": "f3ca6a44e7766528d5ba6d4a978b12e5e082cca4680fff83f8a0b4aacef911a2"
+        },
+        "preview.jpg": {
+          "path": "themes/pirate-phantom-preview.jpg",
+          "sizeBytes": 30995,
+          "sha256": "cf8a5b19da7889e118e97460dbd39c1fb0ed6b2f8cacbacef5fe37f5a4f308a4"
+        }
+      },
+      "preview": {
+        "path": "themes/pirate-phantom-preview.jpg",
+        "sizeBytes": 30995,
+        "sha256": "cf8a5b19da7889e118e97460dbd39c1fb0ed6b2f8cacbacef5fe37f5a4f308a4"
+      }
+    },
+    {
+      "id": "cosmic-astronaut",
+      "name": {
+        "ar": "رائد الفضاء الكوني",
+        "en": "Cosmic Astronaut"
+      },
+      "description": {
+        "ar": "رائد فضاء يطفو فوق سطح قمر بنفسجي ونجوم.",
+        "en": "An astronaut floating over a violet moon surface and stars."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1256762,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/cosmic-astronaut-portrait.webp",
+          "sizeBytes": 636078,
+          "sha256": "ffd9a67ede639c61e2ebc50c12223aff3856f8762e929d430723eb04d3107406"
+        },
+        "landscape.webp": {
+          "path": "themes/cosmic-astronaut-landscape.webp",
+          "sizeBytes": 620684,
+          "sha256": "87330b34aaf5bc638143c9723807c93fa3baa7aba8d096679ff505d809573cae"
+        },
+        "preview.jpg": {
+          "path": "themes/cosmic-astronaut-preview.jpg",
+          "sizeBytes": 42925,
+          "sha256": "30fd5d8df9a3a0f0279ed8c6e02d304a3d4fa607764fc15a31736450fd5bf13c"
+        }
+      },
+      "preview": {
+        "path": "themes/cosmic-astronaut-preview.jpg",
+        "sizeBytes": 42925,
+        "sha256": "30fd5d8df9a3a0f0279ed8c6e02d304a3d4fa607764fc15a31736450fd5bf13c"
+      }
+    },
+    {
+      "id": "jade-ninja-forest",
+      "name": {
+        "ar": "نينجا غابة اليشم",
+        "en": "Jade Ninja Forest"
+      },
+      "description": {
+        "ar": "نينجا مختبئ في غابة خضراء ضبابية تحت القمر.",
+        "en": "A ninja hidden in a misty green forest under the moon."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1226966,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/jade-ninja-forest-portrait.webp",
+          "sizeBytes": 616204,
+          "sha256": "d3297372739034fd2d001a23fed91cd41e906e80eda9e176d467497e759a6948"
+        },
+        "landscape.webp": {
+          "path": "themes/jade-ninja-forest-landscape.webp",
+          "sizeBytes": 610762,
+          "sha256": "61a0a0e70e7fab7e43a833c758b05cbed90359448a21846c7e122ef37ba1cac1"
+        },
+        "preview.jpg": {
+          "path": "themes/jade-ninja-forest-preview.jpg",
+          "sizeBytes": 36269,
+          "sha256": "efdc75e5f47889bd6ad4d7a127e49e02ad00efab2c86e90f52b95a977665fdb6"
+        }
+      },
+      "preview": {
+        "path": "themes/jade-ninja-forest-preview.jpg",
+        "sizeBytes": 36269,
+        "sha256": "efdc75e5f47889bd6ad4d7a127e49e02ad00efab2c86e90f52b95a977665fdb6"
+      }
+    },
+    {
+      "id": "imperial-dragon",
+      "name": {
+        "ar": "التنين الإمبراطوري",
+        "en": "Imperial Dragon"
+      },
+      "description": {
+        "ar": "تنين أبيض وبنفسجي يطير فوق معبد جبلي وشلالات.",
+        "en": "A white-violet dragon flying over a mountain temple and waterfalls."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1232078,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/imperial-dragon-portrait.webp",
+          "sizeBytes": 556546,
+          "sha256": "a27d3af5bb083fe8cff1b7136a458358fe75e873b2bc9a2c099f7559022ad44c"
+        },
+        "landscape.webp": {
+          "path": "themes/imperial-dragon-landscape.webp",
+          "sizeBytes": 675532,
+          "sha256": "35e5201829bc53084bfdc4855e3f3536af2594b121995bbf42701b253c045961"
+        },
+        "preview.jpg": {
+          "path": "themes/imperial-dragon-preview.jpg",
+          "sizeBytes": 40276,
+          "sha256": "9c3085da06d976133a487962d5f7d7bfd0e9832fac3cde9aebb4f5b8327094f8"
+        }
+      },
+      "preview": {
+        "path": "themes/imperial-dragon-preview.jpg",
+        "sizeBytes": 40276,
+        "sha256": "9c3085da06d976133a487962d5f7d7bfd0e9832fac3cde9aebb4f5b8327094f8"
+      }
+    },
+    {
+      "id": "nine-tailed-kitsune",
+      "name": {
+        "ar": "الكيتسوني أبو تسعة ذيول",
+        "en": "Nine-tailed Kitsune"
+      },
+      "description": {
+        "ar": "ثعلب أبيض بتسعة ذيول عند بوابة توري على بحيرة قمرية.",
+        "en": "A nine-tailed white fox by a torii gate on a moonlit lake."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1187080,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/nine-tailed-kitsune-portrait.webp",
+          "sizeBytes": 586902,
+          "sha256": "d275d3b4047d346b2cb8f88a7aab92b7a0f73856d01359080620ac643a5231b5"
+        },
+        "landscape.webp": {
+          "path": "themes/nine-tailed-kitsune-landscape.webp",
+          "sizeBytes": 600178,
+          "sha256": "427d49f2a93185cdf670dba9173cf56b67e7ba8837a77c18f3f8ac47874ec93b"
+        },
+        "preview.jpg": {
+          "path": "themes/nine-tailed-kitsune-preview.jpg",
+          "sizeBytes": 39676,
+          "sha256": "3654aea4bab29bb74eb621bf7a537779e14aa931ad0f94a0e13a2a3b4e3a5ac8"
+        }
+      },
+      "preview": {
+        "path": "themes/nine-tailed-kitsune-preview.jpg",
+        "sizeBytes": 39676,
+        "sha256": "3654aea4bab29bb74eb621bf7a537779e14aa931ad0f94a0e13a2a3b4e3a5ac8"
+      }
+    },
+    {
+      "id": "cyber-samurai-city",
+      "name": {
+        "ar": "مدينة الساموراي السايبر",
+        "en": "Cyber Samurai City"
+      },
+      "description": {
+        "ar": "ساموراي بسيف نيون في مدينة مستقبلية بنفسجية.",
+        "en": "A samurai with a neon blade in a violet future city."
+      },
+      "author": "Pharaoh Ghost",
+      "version": 1,
+      "kind": "background",
+      "minAppVersion": "0.1.0",
+      "downloadSizeBytes": 1457622,
+      "files": {
+        "portrait.webp": {
+          "path": "themes/cyber-samurai-city-portrait.webp",
+          "sizeBytes": 660326,
+          "sha256": "78553e65baeaf15f6b96d063b337edf0d3fdc845abb9782fbf7d958abbab802c"
+        },
+        "landscape.webp": {
+          "path": "themes/cyber-samurai-city-landscape.webp",
+          "sizeBytes": 797296,
+          "sha256": "b715fd8b7dd111c9c6fc4861cab23d3c65e11607cd00c11daab176693a967d18"
+        },
+        "preview.jpg": {
+          "path": "themes/cyber-samurai-city-preview.jpg",
+          "sizeBytes": 42421,
+          "sha256": "56dcfcd0a9e22b105b1c146066a5e53fad5d19c4b933abab48685bfe699a26d7"
+        }
+      },
+      "preview": {
+        "path": "themes/cyber-samurai-city-preview.jpg",
+        "sizeBytes": 42421,
+        "sha256": "56dcfcd0a9e22b105b1c146066a5e53fad5d19c4b933abab48685bfe699a26d7"
+      }
     }
   ]
 }
